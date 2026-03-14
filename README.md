@@ -1,16 +1,23 @@
-## Hi there 👋
+# Huzaifa Rana
 
-<!--
-**HuzaifaR2007/HuzaifaR2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Mechatronics Engineering student at Carleton University  
+Building toward FPGA/ASIC design and verification roles.
 
-Here are some ideas to get you started:
+## What I'm Working On
+Teaching myself hardware design and verification independently 
+RTL design in SystemVerilog, assertion-based verification with SVA, simulated on Questa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **UART Transceiver** — FSM-based TX/RX with loopback testbench and SVA assertions
+- **Synchronous FIFO** — Parameterized with overflow/underflow protection and SVA suite
+- **Parameterized Counter** — Up/down counter with complete assertion coverage
+- **Vending Machine FSM** — Coin-operated FSM with full state transition verification
+
+→ All projects: https://github.com/HuzaifaR2007/Hardware-Design
+
+## Skills
+SystemVerilog · Verilog · SVA Assertions · Questa · RTL Design · FSM Design · Python · Git
+
+## Contact
+📧 huzaifar2007@gmail.com  
+📍 Kanata, ON
