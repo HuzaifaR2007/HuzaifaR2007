@@ -1,6 +1,6 @@
 # Huzaifa Rana
 
-First-year Mechatronics Engineering student at Carleton University  
+Second-year Mechatronics Engineering student at Carleton University  
 Building toward FPGA/ASIC design and verification roles.
 
 ## What I'm Working On
